@@ -17,6 +17,11 @@ class TestBasicOperations:
         """Test subtracting positive numbers"""
         assert subtract(5, 3) == 2
         assert subtract(10, 4) == 6
+    def mod(a, b):
+        return a % b
+
+
+    
 
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
